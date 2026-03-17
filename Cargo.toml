@@ -1,0 +1,7 @@
+[package]
+name = "rlp-rs"
+version = "0.1.0"
+edition = "2024"
+description = "Minimal Recursive Length Prefix (RLP) encoding/decoding library"
+
+[dependencies]
